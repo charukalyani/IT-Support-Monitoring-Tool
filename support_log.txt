@@ -1,0 +1,16 @@
+
+Time: 2025-12-02 20:39:29
+Internet: Connected
+CPU Usage: 9.1%
+RAM Usage: 80.9%
+Disk Usage: 56.9%
+-----------------------------
+
+
+Time: 2025-12-02 20:40:04
+Internet: Disconnected
+CPU Usage: 6.4%
+RAM Usage: 81.8%
+Disk Usage: 56.9%
+-----------------------------
+
