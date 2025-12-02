@@ -1,32 +1,24 @@
-# Python IT Support Monitoring Tool
+# Advanced IT Support Monitoring Tool (Windows)
 
-This is a Windows-based Python tool for IT Support Engineers to monitor system health and generate automated support logs.
+This project is a Python-based monitoring utility designed for IT Support Engineers.  
+It performs system health checks and generates structured CSV logs that can be used for troubleshooting and preventive maintenance.
 
 ## Features
-- Internet connectivity check
-- CPU usage monitoring
-- RAM usage monitoring
-- Disk space monitoring
-- Automatic support log generation
+- Internet connectivity check (using Google's DNS 8.8.8.8)
+- CPU, RAM, and Disk usage monitoring
+- Threshold-based status:
+  - OK
+  - WARNING
+  - CRITICAL
+- Continuous monitoring mode with configurable interval
+- CSV-based logging (`support_log.csv`) – easy to open in Excel
+- Command-line arguments for flexible usage
 
-## Tools Used
+## Technologies Used
 - Python 3
-- psutil library
-- socket module
+- psutil
+- socket, csv, argparse, datetime
 
-## How to Run on Windows
-1. Install Python and add it to PATH
-2. Install dependency:
-   pip install psutil
-3. Run the tool:
-   python monitor.py
-
-## Output
-All results are saved in:
-support_log.txt
-
-## Use Case
-This tool is useful for preventive IT maintenance, daily system health checks, and troubleshooting.
-
-## Author
-Charu Kalyani
+## Installation
+```bash
+pip install psutil
